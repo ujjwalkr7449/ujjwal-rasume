@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ujjwalkumarengineer.netlify.app/sitemap.xml

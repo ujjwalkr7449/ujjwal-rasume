@@ -65,6 +65,9 @@
 .timeline-main ul { margin: 0; padding-left: 14px; color: var(--muted); font-size: 10px; line-height: 1.7; }
 .timeline-main li + li { margin-top: 4px; }
 .contact-phone { display: inline-flex; gap: 9px; align-items: center; margin-top: 12px; color: var(--accent); font-size: 13px; font-weight: 550; }
+.about-social-links { display: flex; gap: 16px; margin: 14px 0 0 22px; }
+.about-social-links a { display: inline-flex; align-items: center; gap: 4px; color: #65636a; font-size: 10px; font-weight: 600; }
+.about-social-links a:hover { color: var(--accent); }
 @media (max-width: 760px) { .timeline-item { grid-template-columns: 96px 1fr; }.timeline-item > .link-arrow { display: none; }.timeline-main ul { font-size: 9px; } }
 @media (max-width: 480px) { .contact-phone { font-size: 12px; } }
 

@@ -67,4 +67,13 @@
 .contact-phone { display: inline-flex; gap: 9px; align-items: center; margin-top: 12px; color: var(--accent); font-size: 13px; font-weight: 550; }
 @media (max-width: 760px) { .timeline-item { grid-template-columns: 96px 1fr; }.timeline-item > .link-arrow { display: none; }.timeline-main ul { font-size: 9px; } }
 @media (max-width: 480px) { .contact-phone { font-size: 12px; } }
+
+.service-list { padding-top: 10px; }
+.service-item { display: grid; grid-template-columns: 28px 1fr 15px; gap: 14px; align-items: start; padding: 19px 0; border-bottom: 1px solid var(--line); }
+.service-item:last-child { border-bottom: 0; }
+.service-index { padding-top: 3px; color: var(--accent); font-size: 9px; font-weight: 650; }
+.service-item h3 { margin: 0 0 7px; font-size: 15px; font-weight: 600; letter-spacing: -.25px; }
+.service-item p { max-width: 440px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.75; }
+.service-item > .link-arrow { margin-top: 2px; color: #9a9795; }
+@media (max-width: 760px) { .service-item { grid-template-columns: 25px 1fr 14px; gap: 10px; }.service-item h3 { font-size: 14px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }

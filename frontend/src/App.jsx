@@ -97,13 +97,11 @@ function App() {
             <div className="hero-actions"><a className="button button-primary" href="#projects">View Projects <ArrowIcon /></a><a className="button button-secondary" href="/resume.pdf" download>Download Resume <ArrowIcon diagonal /></a></div>
             <div className="hero-note"><span className="note-line" /> Python · React · FastAPI · RAG</div>
           </div>
-          <div className="hero-art" aria-label="Abstract illustration of a developer workspace">
-            <div className="hero-art-grid" />
-            <div className="hero-art-label label-top">CREATIVE DEVELOPMENT <span>✳</span></div>
-            <div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
-            <div className="hero-card code-card"><div className="code-card-top"><span /><span /><span /><small>hello_world.jsx</small></div><div className="code-lines"><b>01</b><span><em>const</em> builder = {'{'}</span><b>02</b><span>&nbsp;&nbsp;craft: <i>“with intent”</i>,</span><b>03</b><span>&nbsp;&nbsp;focus: <i>“what’s next”</i></span><b>04</b><span>{'}'}</span></div><div className="code-card-bottom"><span className="tiny-spark">✳</span><span>IDEAS → INTERFACES</span></div></div>
-            <div className="hero-stamp"><span>DESIGNED<br />TO BUILD</span><b>✳</b></div>
-            <div className="hero-art-label label-bottom"><span>WEB · AI · RAG</span><b>●</b></div>
+          <div className="hero-art portrait-art">
+            <img className="hero-photo" src="/ujjwal.png" alt="Portrait of Ujjwal Kumar, AI Engineer and Full Stack Developer" fetchPriority="high" />
+            <div className="portrait-shade" />
+            <div className="portrait-caption"><span>UJJWAL KUMAR · BHOPAL, INDIA</span><strong>AI Engineer &amp; Full Stack Developer</strong></div>
+            <div className="portrait-stamp">✳</div>
           </div>
           <a className="scroll-cue" href="#about"><span /> SCROLL TO EXPLORE</a>
         </section>

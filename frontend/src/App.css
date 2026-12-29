@@ -85,6 +85,8 @@
 .service-item h3 { margin: 0 0 7px; font-size: 15px; font-weight: 600; letter-spacing: -.25px; }
 .service-item p { max-width: 440px; margin: 0; color: var(--muted); font-size: 11px; line-height: 1.75; }
 .service-item > .link-arrow { margin-top: 2px; color: #9a9795; }
+@media (max-width: 760px) { .service-item { grid-template-columns: 25px 1fr 14px; gap: 10px; }.service-item h3 { font-size: 14px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
 
 .hero h1 span { display: block; margin-top: 8px; font-size: clamp(29px, 3.1vw, 44px); line-height: 1.15; letter-spacing: -1.7px; }
 .project-page { max-width: 900px; margin: 0 auto; padding: 68px 0 90px; }

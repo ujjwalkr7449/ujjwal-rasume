@@ -66,17 +66,7 @@ export function AboutPage() {
         <nav className="main-nav" aria-label="Main navigation"><a href="/#projects">Projects</a><a href="/#experience">Experience</a><a href="/#skills">Skills</a></nav>
         <a className="header-contact" href="/#contact">Let’s talk <ArrowIcon diagonal /></a>
       </header>
-      <main className="project-page about-page">
-        <a className="back-link" href="/">← Portfolio home</a>
-        <div className="about-page-intro"><div><span className="section-kicker">ABOUT THE DEVELOPER</span><h1>Ujjwal Kumar</h1><p>AI Engineer and Full Stack Developer based in Bhopal, India.</p></div><img src="/ujjwal.png" alt="Portrait of Ujjwal Kumar" /></div>
-        <div className="project-page-body">
-          <div><h2>Professional focus</h2><p>I build full stack web applications and LLM-powered features with React, Python, FastAPI, LangChain, and vector search. My projects include a PDF question-answering chatbot, a study notes assistant, an e-commerce platform, and a virtual herbal garden.</p></div>
-          <div><h2>Work experience</h2><h3>AI Full Stack Software Developer · tnpLab Private Limited</h3><p>March 2026 – Present. I build RAG question-answering and chatbot features, develop React and FastAPI applications, design database schemas and JWT-secured endpoints, and collaborate using Git.</p><h3>Software Engineer Intern · Yuga Yatra Retail</h3><p>June 2025 – August 2025. I wrote and tested Python and JavaScript, fixed bugs, and supported feature development with the engineering team.</p></div>
-          <div><h2>Education</h2><p>I completed B.Tech CSE at Sagar Institute of Science and Technology (SISTEC), Bhopal, affiliated with Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), in 2026. I completed Class X and XII at Kendriya Vidyalaya NTPC, Kahalgaon, Bhagalpur, Bihar.</p></div>
-          <div><h2>Projects</h2><div className="related-projects">{projects.map((project) => <a key={project.slug} href={projectPath(project)}>{project.title} <ArrowIcon /></a>)}</div></div>
-          <div><h2>Connect</h2><div className="related-projects"><a href="https://www.linkedin.com/in/ujjwalllkumar/" rel="me noreferrer">LinkedIn <ArrowIcon diagonal /></a><a href="https://github.com/ujjwalkr7449" rel="me noreferrer">GitHub <ArrowIcon diagonal /></a><a href="mailto:ujjwalkr7449@gmail.com">Email <ArrowIcon /></a></div></div>
-        </div>
-      </main>
+     
       <footer className="site-footer"><a className="wordmark" href="/"><span className="wordmark-mark">u.</span><span>ujjwal kumar</span></a><a href="/#contact" className="back-top">CONTACT</a></footer>
     </div>
   )

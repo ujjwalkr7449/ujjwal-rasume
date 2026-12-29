@@ -1,10 +1,16 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
-import App from './App.jsx'
+import App, { ProjectPage } from './App.jsx'
+import { projectFromPath } from './projects.js'
 
-createRoot(document.getElementById('root')).render(
+const project = projectFromPath(window.location.pathname)
+const content = (
   <StrictMode>
-    <App />
-  </StrictMode>,
+    {project ? <ProjectPage project={project} /> : <App />}
+  </StrictMode>
 )
+
+const root = document.getElementById('root')
+if (root.hasChildNodes()) hydrateRoot(root, content)
+else createRoot(root).render(content)

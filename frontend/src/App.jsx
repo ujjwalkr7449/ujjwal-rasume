@@ -1,50 +1,5 @@
 import './App.css'
-
-const projects = [
-  {
-    number: '01',
-    title: 'AI PDF Chatbot',
-    eyebrow: 'Retrieval augmented generation',
-    problem: 'Finding specific information across uploaded PDFs can be time-consuming.',
-    solution: 'Retrieves relevant passages with Sentence Transformers and FAISS, then answers questions using a RAG chatbot.',
-    stack: ['Python', 'FastAPI', 'LangChain', 'FAISS', 'Sentence Transformers', 'Groq API', 'Streamlit'],
-    github: 'https://github.com/ujjwalkr7449/rag-document-chatbot',
-    demo: 'https://documentsanalyers.streamlit.app/',
-    visual: 'document',
-  },
-  {
-    number: '02',
-    title: 'AI-SnapShort',
-    eyebrow: 'AI study notes assistant',
-    problem: 'Turning topic images into concise study material can take extra effort.',
-    solution: 'Creates short notes from topic images and answers follow-up questions.',
-    stack: ['React', 'FastAPI', 'LangChain', 'Groq API'],
-    github: 'https://github.com/ujjwalkr7449/image_rag',
-    demo: 'https://snapstudy-frontend-ujjwal7449.vercel.app/',
-    visual: 'notes',
-  },
-  {
-    number: '03',
-    title: 'AI-Powered E-Commerce Platform',
-    eyebrow: 'AI shopping experience',
-    problem: 'Small clothing retailers need product and order tools alongside customer discovery.',
-    solution: 'A full stack store with product and order management, JWT-protected APIs, and a Hugging Face search chatbot.',
-    stack: ['React', 'FastAPI', 'SQLAlchemy', 'MySQL', 'JWT', 'Hugging Face'],
-    github: 'https://github.com/ujjwalkr7449/ira-ai-stylist',
-    visual: 'commerce',
-  },
-  {
-    number: '04',
-    title: 'Virtual Herbal Garden',
-    eyebrow: 'Digital plant discovery',
-    problem: 'Plant information and learning tools can be spread across different places.',
-    solution: 'A plant information site with login, search, notes, 3D models, and a chatbot.',
-    stack: ['React', 'Node.js', 'Express.js', 'MongoDB'],
-    github: 'https://github.com/ujjwalkr7449/Aushadi_veda',
-    demo: 'https://aushadiveda.netlify.app/',
-    visual: 'garden',
-  },
-]
+import { projects, projectPath } from './projects.js'
 
 const skillGroups = [
   { label: 'AI', items: ['LLM applications', 'RAG', 'Prompt engineering', 'Embeddings', 'Semantic search', 'FAISS', 'LangChain', 'LangGraph', 'CrewAI', 'AutoGen (familiar)', 'LlamaIndex (familiar)', 'Hugging Face', 'OpenAI API', 'Groq API', 'AWS Bedrock (familiar)', 'Guardrails', 'Human-in-the-Loop'] },
@@ -76,6 +31,31 @@ function ProjectVisual({ kind, number, title }) {
   )
 }
 
+export function ProjectPage({ project }) {
+  return (
+    <div className="site-shell">
+      <header className="site-header">
+        <a className="wordmark" href="/#home"><span className="wordmark-mark">u.</span><span>ujjwal kumar</span></a>
+        <nav className="main-nav" aria-label="Main navigation"><a href="/#about">About</a><a href="/#projects">Projects</a><a href="/#experience">Experience</a><a href="/#skills">Skills</a></nav>
+        <a className="header-contact" href="/#contact">Let’s talk <ArrowIcon diagonal /></a>
+      </header>
+      <main className="project-page">
+        <a className="back-link" href="/#projects">← All projects</a>
+        <div className="project-page-heading"><span className="section-kicker">PROJECT / {project.number} · {project.eyebrow}</span><h1>{project.title}</h1><p>{project.solution}</p></div>
+        <ProjectVisual kind={project.visual} number={project.number} title={project.title} />
+        <div className="project-page-body">
+          <div><h2>The problem</h2><p>{project.problem}</p></div>
+          <div><h2>The approach</h2><p>{project.solution}</p></div>
+          <div><h2>Technology stack</h2><div className="tag-list">{project.stack.map((item) => <span key={item}>{item}</span>)}</div></div>
+        </div>
+        <div className="hero-actions"><a className="button button-primary" href={project.github} target="_blank" rel="noreferrer">View GitHub <ArrowIcon diagonal /></a>{project.demo && <a className="button button-secondary" href={project.demo} target="_blank" rel="noreferrer">Live demo <ArrowIcon diagonal /></a>}</div>
+        <p className="project-page-author">Built by <a href="/#about">Ujjwal Kumar, AI Engineer and Full Stack Developer</a>.</p>
+      </main>
+      <footer className="site-footer"><a className="wordmark" href="/#home"><span className="wordmark-mark">u.</span><span>ujjwal kumar</span></a><a href="/#contact" className="back-top">CONTACT</a></footer>
+    </div>
+  )
+}
+
 function App() {
   return (
     <div className="site-shell">
@@ -91,7 +71,7 @@ function App() {
         <section className="hero section-wrap" id="home">
           <div className="hero-copy">
             <div className="eyebrow"><span className="status-dot" /> FREELANCE AI &amp; SOFTWARE DEVELOPMENT</div>
-            <h1>Ujjwal Kumar<br /><span>AI Engineer.</span></h1>
+            <h1>Ujjwal Kumar <span>– AI Engineer &amp; Full Stack Developer</span></h1>
             <p className="hero-name"><strong>AI Engineer &amp; Freelance Full Stack Developer</strong> · B.Tech CSE, SISTEC (RGPV), Bhopal · 2026.</p>
             <p className="hero-description">I build end-to-end AI products, software, and web applications with React, Python/FastAPI, RAG, LangChain, and vector search.</p>
             <div className="hero-actions"><a className="button button-primary" href="#projects">View Projects <ArrowIcon /></a><a className="button button-secondary" href="/resume.pdf" download>Download Resume <ArrowIcon diagonal /></a></div>
@@ -108,7 +88,7 @@ function App() {
 
         <section className="about section-wrap" id="about">
           <div className="section-heading"><span className="section-kicker">01 / A LITTLE ABOUT ME</span><h2>Curious by nature.<br /><span>Builder by choice.</span></h2></div>
-          <div className="about-copy"><p>I completed my <strong>B.Tech in Computer Science &amp; Engineering at SISTEC, affiliated with RGPV, in 2026.</strong></p><p>I completed Class XII (2022) and Class X (2020) at <strong>Kendriya Vidyalaya NTPC, Kahalgaon, Bhagalpur, Bihar.</strong></p><p>I build <strong>end-to-end AI products and full stack applications</strong>, with a focus on RAG, LangChain, vector search, React, and FastAPI.</p><a className="text-link" href="#services">Explore freelance services <ArrowIcon diagonal /></a><div className="about-social-links"><a href="https://www.linkedin.com/in/ujjwalllkumar/" target="_blank" rel="me noreferrer">LinkedIn <ArrowIcon diagonal /></a><a href="https://github.com/ujjwalkr7449" target="_blank" rel="me noreferrer">GitHub <ArrowIcon diagonal /></a></div></div>
+          <div className="about-copy"><p>I’m Ujjwal Kumar, an AI Engineer and Full Stack Developer passionate about building intelligent applications using Python, React, FastAPI, LangChain, and modern AI technologies. I specialize in developing AI-powered solutions, Retrieval-Augmented Generation (RAG) systems, intelligent chatbots, and scalable web applications.</p><p>I completed my <strong>B.Tech in Computer Science &amp; Engineering at SISTEC, affiliated with RGPV, in 2026.</strong></p><p>I completed Class XII (2022) and Class X (2020) at <strong>Kendriya Vidyalaya NTPC, Kahalgaon, Bhagalpur, Bihar.</strong></p><a className="text-link" href="#services">Explore freelance services <ArrowIcon diagonal /></a><div className="about-social-links"><a href="https://www.linkedin.com/in/ujjwalllkumar/" target="_blank" rel="me noreferrer">LinkedIn <ArrowIcon diagonal /></a><a href="https://github.com/ujjwalkr7449" target="_blank" rel="me noreferrer">GitHub <ArrowIcon diagonal /></a></div></div>
         </section>
 
         <section className="projects section-wrap" id="projects">
@@ -117,7 +97,7 @@ function App() {
             <ProjectVisual kind={project.visual} number={project.number} title={project.title} />
             <div className="project-info"><div className="project-title-row"><div><span className="project-eyebrow">{project.eyebrow}</span><h3>{project.title}</h3></div><span className="project-index">{project.number}</span></div>
               <div className="project-details"><div><span className="detail-label">THE PROBLEM</span><p>{project.problem}</p></div><div><span className="detail-label">THE APPROACH</span><p>{project.solution}</p></div></div>
-              <div className="project-footer"><div className="tag-list">{project.stack.map((item) => <span key={item}>{item}</span>)}</div><div className="project-links"><a href={project.github} target="_blank" rel="noreferrer">GitHub <ArrowIcon diagonal /></a>{project.demo && <a href={project.demo} target="_blank" rel="noreferrer">Live demo <ArrowIcon diagonal /></a>}</div></div>
+              <div className="project-footer"><div className="tag-list">{project.stack.map((item) => <span key={item}>{item}</span>)}</div><div className="project-links"><a href={projectPath(project)}>Project details <ArrowIcon /></a><a href={project.github} target="_blank" rel="noreferrer">GitHub <ArrowIcon diagonal /></a>{project.demo && <a href={project.demo} target="_blank" rel="noreferrer">Live demo <ArrowIcon diagonal /></a>}</div></div>
             </div>
           </article>)}</div>
         </section>

@@ -101,6 +101,18 @@
 .project-page-body { display: grid; gap: 18px; margin-top: 30px; }
 .project-page-body h2 { margin: 0 0 5px; font-size: 20px; font-weight: 600; }
 .project-page-body p { margin: 0; }
+.project-page-body h3 { margin: 14px 0 3px; font-size: 16px; font-weight: 600; }
+.project-page-body ul { margin: 0; padding-left: 20px; color: var(--muted); font-size: 15px; line-height: 1.75; }
+.project-page-body li + li { margin-top: 4px; }
 .project-page-body .tag-list span { font-size: 12px; padding: 6px 9px; }
 .project-page-author { margin-top: 30px; color: var(--muted); font-size: 13px; }
+.related-projects { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 22px; }
+.related-projects h2 { width: 100%; margin: 0; font-size: 20px; font-weight: 600; }
+.related-projects a { display: inline-flex; align-items: center; gap: 5px; color: var(--accent); font-size: 13px; font-weight: 600; }
+.project-page-body .related-projects { margin-top: 0; }
+.about-page-intro { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 32px 0; }
+.about-page-intro h1 { margin: 7px 0; font-size: clamp(40px, 5vw, 64px); font-weight: 500; letter-spacing: -2.5px; }
+.about-page-intro p { margin: 0; color: var(--muted); font-size: 16px; }
+.about-page-intro img { width: 150px; height: 150px; object-fit: cover; object-position: center 30%; border-radius: 5px; }
 @media (max-width: 480px) { .hero h1 span { font-size: 29px; letter-spacing: -1.2px; }.project-page { padding: 45px 0 60px; }.project-page .project-visual { height: 220px; }.project-page .visual-art { transform: translateX(-50%) scale(1.1); } }
+@media (max-width: 480px) { .about-page-intro { align-items: start; flex-direction: column-reverse; }.about-page-intro img { width: 110px; height: 110px; } }

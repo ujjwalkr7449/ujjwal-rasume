@@ -96,7 +96,7 @@ function App() {
       <main>
         <section className="hero section-wrap" id="home">
           <div className="hero-copy">
-            <div className="eyebrow"><span className="status-dot" /> FREELANCE AI &amp; SOFTWARE DEVELOPMENT</div>
+            <div className="eyebrow"><span className="status-dot" /> AI Engineer </div>
             <h1>Ujjwal Kumar <span>– AI Engineer &amp; Full Stack Developer</span></h1>
             <p className="hero-name"><strong>AI Engineer &amp; Freelance Full Stack Developer</strong> · B.Tech CSE, SISTEC (RGPV), Bhopal · 2026.</p>
             <p className="hero-description">I build end-to-end AI products, software, and web applications with React, Python/FastAPI, RAG, LangChain, and vector search.</p>

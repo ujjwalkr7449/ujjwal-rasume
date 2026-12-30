@@ -101,12 +101,12 @@ function App() {
             <p className="hero-name"><strong>AI Engineer</strong> · B.Tech CSE, SISTEC (RGPV), Bhopal · 2026.</p>
             <p className="hero-description">I build end-to-end AI products, software, and web applications with React, Python/FastAPI, RAG, LangChain, and vector search.</p>
             <div className="hero-actions"><a className="button button-primary" href="#projects">View Projects <ArrowIcon /></a><a className="button button-secondary" href="/resume.pdf" download>Download Resume <ArrowIcon diagonal /></a></div>
-            <div className="hero-note"><span className="note-line" /> Python · React · FastAPI · RAG · LangChain · DeepLearning · neural network </div>
+            <div className="hero-note"><span className="note-line" /> Python · React · FastAPI · RAG · LangChain · DeepLearning · Neural Network </div>
           </div>
           <div className="hero-art portrait-art">
             <img className="hero-photo" src="/ujjwal.png" alt="Portrait of Ujjwal Kumar, AI Engineer and Full Stack Developer" fetchPriority="high" />
             <div className="portrait-shade" />
-            <div className="portrait-caption"><span>UJJWAL KUMAR · BHOPAL, INDIA</span><strong>AI Engineer &amp; Full Stack Developer</strong></div>
+            <div className="portrait-caption"><span>UJJWAL KUMAR · BHOPAL, INDIA</span><strong>AI Engineer</strong></div>
             <div className="portrait-stamp">✳</div>
           </div>
           <a className="scroll-cue" href="#about"><span /> SCROLL TO EXPLORE</a>

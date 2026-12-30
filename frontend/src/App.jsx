@@ -4,7 +4,7 @@ import { projects, projectPath } from './projects.js'
 const skillGroups = [
   { label: 'AI', items: ['LLM applications', 'RAG', 'Prompt engineering', 'Embeddings', 'Semantic search', 'FAISS', 'LangChain', 'LangGraph', 'CrewAI', 'AutoGen (familiar)', 'LlamaIndex (familiar)', 'Hugging Face', 'OpenAI API', 'Groq API', 'AWS Bedrock (familiar)', 'Guardrails', 'Human-in-the-Loop'] },
   { label: 'Backend', items: ['Python', 'FastAPI', 'REST APIs', 'JWT', 'SQLAlchemy', 'Node.js', 'Express.js'] },
-  { label: 'Frontend', items: ['React.js', 'Streamlit'] },
+  { label: 'Frontend', items: ['React.js', 'Streamlit','HTML', 'CSS'] },
   { label: 'Database', items: ['SQL', 'MySQL', 'MongoDB'] },
   { label: 'Tools', items: ['Git', 'GitHub', 'Docker', 'Vercel', 'Netlify'] },
 ]
